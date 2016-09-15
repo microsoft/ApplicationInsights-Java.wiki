@@ -10,11 +10,11 @@ An example:
 	`<Instrumentation>`
 
 		`<BuiltIn>`
-		         `<RuntimeException stackSize="7">`****
-				`<Suppress>NumberFormatException</Suppress>`****
+		         `<RuntimeException stackSize="7">`
+				`<Suppress>NumberFormatException</Suppress>`
 
-				`<Valid>com.mycompany.package.that.might.throw</Valid>`****
-			`</RuntimeException>`****
+				`<Valid>com.mycompany.package.that.might.throw</Valid>`
+			`</RuntimeException>`
 		`</BuiltIn>`
 
 	`</Instrumentation>`
