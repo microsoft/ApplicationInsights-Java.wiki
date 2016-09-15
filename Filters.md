@@ -53,6 +53,8 @@ For example, if the filter has a property 'percentage', it should have a 'setPer
 
 Please note that the SDK will ignore a filter that threw any exception thrown during initialization.
 
+A sample filter can be found [here](https://github.com/Microsoft/ApplicationInsights-Java/blob/master/samples/src/main/java/com/microsoft/applicationinsights/sample/SampleFilter.java)
+
 ## Built In Filters
 
 The framework also sets its own built in filters to ease the work of users.
