@@ -10,11 +10,11 @@ An example:
 	`<Instrumentation>`
 
 		`<BuiltIn>`
-			**`<RuntimeException stackSize="7">`**
-				**`<Suppress>NumberFormatException</Suppress>`**
+		         `<RuntimeException stackSize="7">`****
+				`<Suppress>NumberFormatException</Suppress>`****
 
-				**`<Valid>com.mycompany.package.that.might.throw</Valid>`**
-			**`</RuntimeException>`**
+				`<Valid>com.mycompany.package.that.might.throw</Valid>`****
+			`</RuntimeException>`****
 		`</BuiltIn>`
 
 	`</Instrumentation>`
@@ -26,3 +26,5 @@ By default, the SDK will report the full stack trace of the exception. You can c
 By default the SDK will report every runtime exception within the application. You can suppress exceptions with the 'Suppress' keyword. In our example we suppress all 'NumberFormatException's. Please note that you can have multiple 'Suppress' tags
 
 You can use the 'Valid' tag to instruct the Agent to report only RuntimeExceptions which have the 'Valid' package in their stack trace. In our example we ask for RuntimeExceptions which com.mycompany.package.that.might.throw is their stack
+Please note that you can have multiple 'Valid' tags
+
