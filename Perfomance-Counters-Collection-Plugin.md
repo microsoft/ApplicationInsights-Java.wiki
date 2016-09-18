@@ -10,4 +10,4 @@ Then you will need to configure that in the ApplicationInsights.xml under the <P
 
 			`<Plugin>com.microsoft.applicationinsights.sample.SamplePCPlugin</Plugin>`
 
-		`</PerformanceCounters>`
+`		</PerformanceCounters>`
