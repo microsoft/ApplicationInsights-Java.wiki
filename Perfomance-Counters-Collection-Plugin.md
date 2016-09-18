@@ -4,7 +4,7 @@ You can be notified before and after the collection is done by implementing the 
 
 You will need to implement the '_preCollection_' and '_postCollection_' methods.
 
-Then you will need to configure that in the ApplicationInsights.xml under the __PerformanceCounters __tag. Example:
+Then you will need to configure that in the ApplicationInsights.xml under the PerformanceCounters tag. Example:
 
 `		<PerformanceCounters>`
 
