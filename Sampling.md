@@ -25,22 +25,32 @@ Attributes that the user can set
 Configuration is done in the ApplicationInsights.xml. For example:
 
 `<Sampling>`
+
   `<Fixed>`
+
     `<SamplingPercentage>90</SamplingPercentage>`
+
   `</Fixed>`
+
 `</Sampling>`
 
 
-## Adaptive
+## Adaptive Sampler
 The key here is the number of telemetries per second that is set in configuration by the user.
 The SDK will try to restrict the amount of telemetries per seconds that is sent from the SDK so in Average it matchs the requested number.
 
 `<Sampling>`
+
   `<Adaptive>`
+
     `<MaxTelemetriesPerSecond>100</MaxTelemetriesPerSecond>`
+
     `<MovingAverageRatio>0.5</MovingAverageRatio>`
+
     `<EvaluationTimeInSec>120</EvaluationTimeInSec>`
+
   `</Adaptive>`
+
 `</Sampling>`
 
 
