@@ -7,16 +7,20 @@ There are two types of Sampling. Fixed and Adaptive which can be configured in t
 
 ## Fixed Sampler
 Will allow a fixed rate of telemetries (default is 100%)
-Will try to sample in all correlated telemetries, by the following:
- User id
- Operation id
+Will try to sample in all correlated telemetries, by the following order:
+ 
+ User id: The value found in the User Id (in the telemetry's context)
+ Operation id: The value found in the Operation Id (in the telemetry's context)
  Random
+
+The value that is calculated will be matched against the Sampling Percentage threshold.
+If the value is greater than the threshold, the telemetry will be sent to the server. Else, it will be discarded.
 
 Attributes that the user can set
 
 **IncludeTypes:** The telemetry types that will be evaluated for sampling. 
               Default: all
-              Possible values: Event, Trace, PageView, Request
+              Possible values: _Event, Trace, PageView, Request_
 
 **ExcludeTypes**: The telemetry types that will not **** be evaluated for sampling.
 
