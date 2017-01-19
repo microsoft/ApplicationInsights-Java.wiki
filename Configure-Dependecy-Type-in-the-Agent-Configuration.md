@@ -2,8 +2,8 @@ Configure Dependecy Type in the Agent Configuration
 
 When configuring classes to be instrumented in the AI-Agent.xml you can now set the 'Type' of class:
 
-<Class name="full.path.to.TheClass" Type="Service">
-   <Method name="method"/>
-</Class>
+`<Class name="full.path.to.TheClass" Type="Service">`
+   `<Method name="method"/>`
+`</Class>`
 
 In this example the method "method" of class "full.path.to.TheClass" will be captured by the Agent. Every time it is called the Agent will send a Telemetry that measured the time it took to execute it, the Telemetry will also carry the Type, which is 'Service' in this example.
