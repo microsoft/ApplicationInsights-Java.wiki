@@ -1,4 +1,4 @@
-Configure Dependecy Type in the Agent Configuration
+Configure Dependency Type in the Agent Configuration
 
 When configuring classes to be instrumented in the AI-Agent.xml you can now set the 'Type' of class:
 
