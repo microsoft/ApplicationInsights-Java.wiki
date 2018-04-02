@@ -46,8 +46,8 @@ This assumes the web application is using the WebRequestTrackingFilter.
 ```XML
 <ApplicationInsights xmlns="http://schemas.microsoft.com/ApplicationInsights/2013/Settings">
 	<!-- 
-		The channel is in charge of sending telemetry items to the cloud.
-		This showcases the default values.
+	The channel is in charge of sending telemetry items to the cloud.
+	This showcases the default values.
 	-->
 	<Channel type="com.microsoft.applicationinsights.channel.concrete.inprocess.InProcessTelemetryChannel">
 		<DeveloperMode>false</DeveloperMode>
