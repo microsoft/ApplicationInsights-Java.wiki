@@ -1,24 +1,24 @@
 From the upcoming Beta SDK Release we would have the Telemetry Processor based Sampling Mechanism for Fixed Rate Telemetry Sampling. It provides a more cleaner way to sample and adds more flexibility. The new way of sampling would require users to add following lines in their ApplicationInsights.xml File:
 
 In the ApplicationInsights.xml file add the following:
-
-    `<TelemetryProcessors>`
-        `<BuiltInProcessors>`
-            `<Processor type = "FixedRateSamplingTelemetryProcessor">`
-                `<Add name = "SamplingPercentage" value = "50" />`
-                `<ExcludedTypes>`
-                    `<ExcludedType>Request</ExcludedType>`
-                `</ExcludedTypes>`
-                `<IncludedTypes>`
-                    `<IncludedType>Request</IncludedType>`
-                    `<IncludedType>Trace</IncludedType>`
-                    `<IncludedType>Dependency</IncludedType>`
-                    `<IncludedType>Exception</IncludedType>`
-                `</IncludedTypes>`
-            `</Processor>`
-        `</BuiltInProcessors>`
-    `</TelemetryProcessors>`
-
+```XML
+    <TelemetryProcessors>
+        <BuiltInProcessors>
+            <Processor type="FixedRateSamplingTelemetryProcessor">
+                <Add name="SamplingPercentage" value="50" />
+                <ExcludedTypes>
+                    <ExcludedType>Request</ExcludedType>
+                </ExcludedTypes>
+                <IncludedTypes>
+                    <IncludedType>Request</IncludedType>
+                    <IncludedType>Trace</IncludedType>
+                    <IncludedType>Dependency</IncludedType>
+                    <IncludedType>Exception</IncludedType>
+                </IncludedTypes>
+            </Processor>
+        </BuiltInProcessors>
+    </TelemetryProcessors>
+```
 Where Included and Excluded Type can take following values : Dependency, Event, Exception, PageView, Request and Trace.
 
 The sampling percentage should be of the form 100 / N. Avoiding to follow this would lead to unexpected behavior on Portal and Analytics. Some of the valid percentages can be (50, 33, 25, 20, 10 .....)
