@@ -219,7 +219,7 @@ This assumes the web application is using the WebRequestTrackingFilter.
 		However, it is up to the TelemetryProcessor implementation to enforce this contract.
 		-->
 		<BuiltInProcessors>
-			<Processor type="com.microsoft.applicationinsights.internal.channel.samplingV2.FixedRateSamplingTelemetryProcessor">
+			<Processor type="FixedRateSamplingTelemetryProcessor">
 				<!-- This calls setSamplingPercentage(100.0) -->
 				<Add name="SamplingPercentage" value="100.0" />
 				<!-- 
@@ -243,7 +243,7 @@ This assumes the web application is using the WebRequestTrackingFilter.
 			Configures a filter on RequestTelemetry.
 			This filter only applies to RequestTelemetry and filter out items with a duration less than a given minimum and having a response code in a given list.
 			-->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.RequestTelemetryFilter">
+			<Processor type="RequestTelemetryFilter">
 				<!--
 				If value > 0, this filters out any requests which have a duration less than this value.
 				A value <= 0 means there is no limit, i.e. telemetry will pass through regardless of duration.
@@ -262,13 +262,13 @@ This assumes the web application is using the WebRequestTrackingFilter.
 			This processor checks the 'telemetry.getContext().getOperation().getSyntheticSource()'.
 			It filters out all items with a synthetic source or only the given set of sources.
 			-->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.SyntheticSourceFilter">
+			<Processor type="SyntheticSourceFilter">
 				<!-- A CSV of sources to filter out -->
 				<Add name="NotNeededSources" value="" />
 			</Processor>
 			
 			<!-- Filters out PageView telemetry with a specific duration, name or URI based on configuration. -->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.PageViewTelemetryFilter">
+			<Processor type="PageViewTelemetryFilter">
 				<!-- Configures the threshold for filtering PageView items. Durations < this value are filtered out. -->
 				<Add name="DurationThresholdInMS" value="1" />
 				<!-- A CSV of page names to filter out. This is an exact match comparison. -->
@@ -281,7 +281,7 @@ This assumes the web application is using the WebRequestTrackingFilter.
 			</Processor>
 			
 			<!-- Filters out EventTelemetry if its name is in the given list. -->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.TelemetryEventFilter">
+			<Processor type="TelemetryEventFilter">
 				<!-- A CSV list of event names to filter out -->
 				<Add name="NotNeededNames" value="" />
 			</Processor>
@@ -292,13 +292,13 @@ This assumes the web application is using the WebRequestTrackingFilter.
 			
 			By default, all messages are filtered out.
 			-->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.TraceTelemetryFilter">
+			<Processor type="TraceTelemetryFilter">
 				<!-- The minimum level to send. If set to 'OFF', then all TraceTelemetry is filtered out. -->
 				<Add name="FromSeverityLevel" value="OFF" />
 			</Processor>
 			
 			<!-- Filters out MetricTelemetry items if their names are in the given set of names. -->
-			<Processor type="com.microsoft.applicationinsights.internal.processor.MetricTelemetryFilter">
+			<Processor type="MetricTelemetryFilter">
 				<!-- A CSV of metric names to filter out -->
 				<Add name="NotNeeded" value="" />
 			</Processor>
