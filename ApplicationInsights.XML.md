@@ -322,7 +322,7 @@ This assumes the web application is using the WebRequestTrackingFilter.
 	Possible values for type are 'CONSOLE', 'FILE' and 'OFF'.
 	-->
 	<SDKLogger type="CONSOLE">
-		<!-- Configures the minimum log level to display. TRACE is the default which includes log messages at all levels. -->
+		<!-- Configures the minimum log level to display. TRACE is the default which includes log messages at all levels. Other possible levels in descending verbosity order are: INFO, WARN, ERROR  -->
 		<Level>TRACE</Level>
 		
 		<!-- The following elements only apply when type="FILE" -->
