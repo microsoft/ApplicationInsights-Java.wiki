@@ -200,11 +200,11 @@ This assumes the web application is using the WebRequestTrackingFilter.
 	-->
 	<TelemetryProcessors>
 		<!--
-		In code, BuiltIn TelemetryProcessors are annotated with @BuildInProcessor.
+		In code, BuiltIn TelemetryProcessors are annotated with @BuiltInProcessor.
 		This section can be used to load and configure these processors.
 		By default, none of these are loaded.
 		
-		Both the BuildInProcessors and CustomProcessors have the same child structure.
+		Both the BuiltInProcessors and CustomProcessors have the same child structure.
 		In each section, 'Processor' elements can be added with a required 'type' attribute specifying the FQCN of the TelemetryProcessor implementation.
 		This enables that processor and the child elements of Processor configure that class.
 		
