@@ -329,8 +329,8 @@ This assumes the web application is using the WebRequestTrackingFilter.
 		
 		<!-- Specifies the logfile filename prefix -->
 		<UniquePrefix><!-- REQUIRED; no default --></UniquePrefix>
-		<!-- Folder where logfiles will be written. This folder is relative to System.getProperty("java.io.tmpdir") -->
-		<BaseFolder><!-- /javasdklogs --></BaseFolder>
+		<!-- Base Folder Path where logfiles will be written. This should be the absolute path of the folder location. -->
+		<BaseFolderPath><!-- C:/home/javasdklogs --></BaseFolderPath>
 		<!-- The number of logfiles to retain. When this number is exceeded, the oldest file is deleted. -->
 		<NumberOfFiles>2</NumberOfFiles>
 		<!-- The total size of all logfiles to retain. This is distributed evenly amongst the number of files. Once this size is exceeded, the oldest file is deleted. -->
