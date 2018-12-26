@@ -1,7 +1,7 @@
 # Simple Dockerfile example (Tomcat)
 This example uses the Tomcat base image. The implementation will vary slightly depending on the chosen application server. Refer to that application server's documentation regarding the proper procedures for adding `-javaagent` to the JVM options.
 
-This assumes a WAR file deployment which has a dependency on applciationinsights-web and has the WebRequestTrackingFilter configured. See [the documentation](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-java-get-started) for more details on building your application.
+This assumes a WAR file deployment which has a dependency on applicationinsights-web and has the WebRequestTrackingFilter configured. See [the documentation](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-java-get-started) for more details on building your application.
 ```dockerfile
 FROM tomcat:8.5-jre8
 
