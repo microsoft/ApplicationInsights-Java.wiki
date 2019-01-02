@@ -177,31 +177,30 @@ The collection frequency must be at least 1.
 </PerformanceCounters>
 ```
 ## QuickPulse
+QuickPulse is the nickname for Live Metrics found in the Application Insights blade on the Azure portal.
+By default, it is enabled.
+
+To disable, set the attribute `enabled="false"`.
 ```XML	
-	<!--
-	QuickPulse is the nickname for Live Metrics found in the Application Insights blade on the Azure portal.
-	By default, it is enabled.
-	-->
-	<QuickPulse enabled="true" />
+<QuickPulse enabled="true" />
 ```
 ## TelemetryInitializers
+TelemetryInitializers can transform a Telemetry object before being sent.
+They are called after the ContextInitializers and before the TelemetryProcessors.
+They are very similar to the TelemetryProcessors, except they cannot prevent telemetry items from being sent.
+TelemetryInitializers can only modify a Telemetry item before being passed to the TelemetryProcessors
 ```XML
-	<!--
-	TelemetryInitializers can transform a Telemetry object before being sent.
-	They are called after the ContextInitializers and before the TelemetryProcessors.
-	They are very similar to the TelemetryProcessors, except they cannot prevent telemetry items from being sent.
-	TelemetryInitializers can only modify a Telemetry item before being passed to the TelemetryProcessors
-	-->
-	<TelemetryInitializers>
-		<!-- Examples of custom initializers -->
-		<Add type="mypackage.MyCustomTelemetryInitializer" />
-		
-		<!-- If you would like the initializer to be configurable, provide a constructor with a single parameter of type Map<String, String> -->
-		<Add type="mypackage.MyConfigurableTelemetryInitializer">
-			<Param name="some_config_property" value="some_value" />
-		</Add>
-	</TelemetryInitializers>
+<TelemetryInitializers>
+	<!-- Examples of custom initializers -->
+	<Add type="mypackage.MyCustomTelemetryInitializer" />
+	
+	<!-- If you would like the initializer to be configurable, provide a constructor with a single parameter of type Map<String, String> -->
+	<Add type="mypackage.MyConfigurableTelemetryInitializer">
+		<Param name="some_config_property" value="some_value" />
+	</Add>
+</TelemetryInitializers>
 ```
+
 ## TelemetryProcessors
 TelemetryProcessors can be thought of as filters for telemetry items.
 Telemetry items are sent to the TelemetryProcessors as the last step before sending.
