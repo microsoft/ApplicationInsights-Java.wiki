@@ -210,17 +210,17 @@ The best example of this is sampling.
 The following subsections describe the child elements of `<TelemetryProcessors />`
 
 ### BuiltInProcessors
-In the source code, BuiltIn TelemetryProcessors are annotated with @BuiltInProcessor.
+In the source code, BuiltIn TelemetryProcessors are annotated with `@BuiltInProcessor`.
 This section can be used to load and configure these processors.
 **NOTE: By default, none of these are loaded.**
 	
 Both the BuiltInProcessors and CustomProcessors have the same child structure.
-In each section, 'Processor' elements can be added with a required 'type' attribute specifying the FQCN of the TelemetryProcessor implementation.
+In each section, `<Processor />` elements can be added with a required `type` attribute specifying the FQCN of the `TelemetryProcessor` implementation.
 This enables that processor and the child elements of Processor configure that class.
 	
-The 'Add' elements call setters in the TelemetryProcessor implementation.
-The implementation must have a setter defined matching the 'name' attribute.
-See examples below.
+The `<Add />` elements call setters in the `TelemetryProcessor` implementation.
+The implementation must have a setter defined matching the `name` attribute.
+For example, `<Add name="SamplingPercentage" value="100.0" />` would indicate the method `setSamplingPercentage` should be passed the parameter `"100.0"`.
 	
 There are two other configuration elements available: ExcludedTypes and IncludedTypes.
 These specify the Telemetry item types which should be handled by the TelemetryProcessor.
@@ -228,12 +228,12 @@ The TelemetryProcessor implementation should include these methods respectively:
 Generally, a Telemetry item will be processed if the item type is not in the ExcludedTypes and when the IncludedTypes set is non-empty, the item type is in the IncludedTypes.
 However, it is up to the TelemetryProcessor implementation to enforce this contract.
 
-The following subsections describe child elements of `<BuiltInProcessors>`.
+The following subsections describe the built-in processors. These should be configured as child elements of `<BuiltInProcessors>`.
 
 #### FixedRateSamplingTelemetryProcessor
 ```XML
 <Processor type="FixedRateSamplingTelemetryProcessor">
-	<!-- This calls setSamplingPercentage(100.0) -->
+	<!-- This calls setSamplingPercentage("100.0") -->
 	<Add name="SamplingPercentage" value="100.0" />
 	<!-- 
 	By default, nothing is excluded.
