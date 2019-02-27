@@ -1,6 +1,7 @@
 # Description
 TBD
 ## Config Snippet
+Refer to the [configuration file documentation](https://github.com/Microsoft/ApplicationInsights-Java/wiki/ApplicationInsights.XML) for more information about configuration.
 ```XML
 <TelemetryModules>
   <!-- This module is added by default with default configuration. You only need to add this if you want to change the default configuration -->
