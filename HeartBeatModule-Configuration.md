@@ -1,4 +1,6 @@
-# Config Snippet
+# Description
+TBD
+## Config Snippet
 ```XML
 <TelemetryModules>
   <!-- This module is added by default with default configuration. You only need to add this if you want to change the default configuration -->
