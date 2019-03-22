@@ -24,7 +24,6 @@ A work in-progress...
       <HTTP enabled="true" W3C="false" enableW3CBackCompat="true" />
       <JDBC enabled="true" />
       <AgentJmx enabled="true" /> <!-- TBD -->
-      <HIBERNATE enabled="true" />
       <MaxStatementQueryLimitInMS>10000</MaxStatementQueryLimitInMS>
       <RuntimeException enabled="true" stackSize="**Integer.MAX_VALUE**|FULL">
         <Suppress name="" /><!-- prefixes of FQCNs of exceptions to suppress; if these are found in the stack trace, it will be suppressed -->
