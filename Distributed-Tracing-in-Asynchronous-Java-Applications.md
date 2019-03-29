@@ -85,7 +85,7 @@ public class configuration {
     }
 
     /**
-     * A wrapper class that holds the instance of runnable and the associated context with it
+     * A wrapper class that holds the instance of runnable and the associated context
      */
     private final class Wrapped implements Runnable {
         private final Runnable task;
