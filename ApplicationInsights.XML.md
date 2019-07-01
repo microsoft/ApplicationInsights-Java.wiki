@@ -162,8 +162,8 @@ The collection frequency must be at least 1.
 	
 	<!--
 	Below, you'll find some example JMX metrics.
-	There are three supported JMX metric attribute types: REGULAR (the default), COMPOSITE and TABULAR.
-		COMPOSITE attributes are of the form 'X.y' and TABULAR attributes are of the form 'X.y.z'.
+	There are two supported JMX metric attribute types: REGULAR (the default) and COMPOSITE.
+		COMPOSITE attributes are of the form 'X.y'.
 	-->
 	<Jmx>
 		<Add displayName="Thread Count"
