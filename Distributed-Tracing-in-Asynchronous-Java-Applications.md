@@ -17,7 +17,7 @@ Step 1: Ensure that prerequisites are satisfied and application has enabled asyn
 
 Step 2: Create a rest controller with asynchronous method. Here is an example of rest controller which makes asynchronous calls to GitHub lookup service:
 
-```
+```java
 @RestController
 public class LookupController {
 
@@ -56,7 +56,7 @@ public class LookupController {
 ```
 Step 3: Override the springboot TaskExecutor default implementation with instrumented task executor. This helps in propagating context. Here is how you can do it.
 
-```
+```java
 @Configuration
 public class configuration {
 
@@ -117,7 +117,7 @@ Step 1: Ensure that prerequisites are satisfied. Enable scheduling in Springboot
 
 Step 2: Create a scheduled method which makes outbound calls (i.e HTTP, SQL etc.). Here is an example about it.
 
-```
+```java
 @Component
 public class SampleBean {
 
@@ -134,7 +134,7 @@ public class SampleBean {
 ```
 Step 3: Step 3: Override the springboot TaskExecutor default implementation with instrumented task executor. This helps in propagating context. Here is how it can be done.
 
-```
+```java
 @Configuration
 public class AppConfig implements SchedulingConfigurer {
 
