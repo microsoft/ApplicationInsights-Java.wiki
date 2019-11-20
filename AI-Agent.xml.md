@@ -23,12 +23,7 @@ A work in-progress...
       <Jedis enabled="true" thresholdInMS="10000" />
       <HTTP enabled="true" W3C="false" enableW3CBackCompat="true" />
       <JDBC enabled="true" />
-      <AgentJmx enabled="true" /> <!-- TBD -->
       <MaxStatementQueryLimitInMS>10000</MaxStatementQueryLimitInMS>
-      <RuntimeException enabled="true" stackSize="**Integer.MAX_VALUE**|FULL">
-        <Suppress name="" /><!-- prefixes of FQCNs of exceptions to suppress; if these are found in the stack trace, it will be suppressed -->
-        <Valid name="" /><!-- use this to "unsuppress" a subset of the suppressed list -->
-      </RuntimeException>
       <!-- TBD: find result of setSimpleBuiltInClasses -->
     </BuiltIn>
 
