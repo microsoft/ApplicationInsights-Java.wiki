@@ -12,7 +12,8 @@ This assumes the web application is using the WebRequestTrackingFilter.
 
 	<!-- Replace the value here with your key from the portal: -->
 	<InstrumentationKey>ffffeeee-dddd-cccc-bbbb-aaaa99998888</InstrumentationKey>
-
+        <!-- or use Connection String (since 2.5.1): -->
+        <!-- <ConnectionString>InstrumentationKey=ffffeeee-dddd-cccc-bbbb-aaaa99998888</ConnectionString> -->
 
 	<!-- HTTP request component (not required for bare API) -->
 	<!-- These modules enable collection of additional telemetry or metadata -->
@@ -92,6 +93,14 @@ The instrumentation key acquired from the Azure portal .
 ```XML	
 <InstrumentationKey>ffffeeee-dddd-cccc-bbbb-aaaa99998888</InstrumentationKey>
 ```
+## ConnectionString
+_Since 2.5.1_
+
+Instead of `InstrumentationKey`, one may choose to use `ConnectionString`:
+```XML
+<ConnectionString>InstrumentationKey=ffffeeee-dddd-cccc-bbbb-aaaa99998888</ConnectionString>
+```
+
 ## Telemetry Modules
 TelemetryModules are flexible components which can be used for a variety of purposes.
 For example:
