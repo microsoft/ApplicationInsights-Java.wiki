@@ -12,7 +12,7 @@ This assumes the web application is using the WebRequestTrackingFilter.
 
 	<!-- Replace the value here with your key from the portal: -->
 	<InstrumentationKey>ffffeeee-dddd-cccc-bbbb-aaaa99998888</InstrumentationKey>
-        <!-- or use Connection String (since 2.5.1): -->
+        <!-- or use a connection string instead of the InstrumentationKey element (since 2.5.1): -->
         <!-- <ConnectionString>InstrumentationKey=ffffeeee-dddd-cccc-bbbb-aaaa99998888</ConnectionString> -->
 
 	<!-- HTTP request component (not required for bare API) -->
