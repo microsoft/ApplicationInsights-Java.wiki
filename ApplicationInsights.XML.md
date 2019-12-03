@@ -95,11 +95,15 @@ The instrumentation key acquired from the Azure portal .
 ```
 ## ConnectionString
 _Since 2.5.1_
+The Connection String can be found in your Application Insights resource's Overview pane in the Azure Portal.
 
-Instead of `InstrumentationKey`, one may choose to use `ConnectionString`:
+This can be use instead of `InstrumentationKey`:
 ```XML
 <ConnectionString>InstrumentationKey=ffffeeee-dddd-cccc-bbbb-aaaa99998888</ConnectionString>
 ```
+
+### Environment Variable
+Alternatively, you may set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING` to your Connection String. This will override any value found in the configuration XML.
 
 ## Telemetry Modules
 TelemetryModules are flexible components which can be used for a variety of purposes.
