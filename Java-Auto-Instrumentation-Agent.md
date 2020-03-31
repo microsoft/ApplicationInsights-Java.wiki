@@ -24,7 +24,7 @@ Download [applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar](https://applicatio
 
 Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application's JVM args
 
-**TODO add link with additional help for modifying different application servers' JVM args**
+Tips on [configuring JVA args.](https://github.com/microsoft/ApplicationInsights-Java/wiki/Modifying-application-server's-JVM-args)
 
 **3. Point the agent to your Application Insights resource**
 
