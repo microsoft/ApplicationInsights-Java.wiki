@@ -13,10 +13,10 @@ Tips for adding `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar`
 
 # Spring Boot
 
-Add the JVM arg `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` somewhere before `-jar <myapp.jar>`, e.g.
+Add the JVM arg `javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` somewhere before `-jar <myapp.jar>`, e.g.
 
 ```
-java javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar -jar myapp.jar
+java javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar -jar myapp.jar
 ```
 
 (args placed after `-jar <myapp.jar>` are passed to the app as program args).
@@ -29,7 +29,7 @@ java javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar -jar m
 If you installed Tomcat via `apt-get` or `yum`, then you should have a file `/etc/tomcat8/tomcat8.conf`.  Add this line to the end of that file:
 
 ```
-JAVA_OPTS="$JAVA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+JAVA_OPTS="$JAVA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar"
 ```
 
 ## Tomcat installed via download and unzip
@@ -37,10 +37,10 @@ JAVA_OPTS="$JAVA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEP
 If you installed Tomcat via download and unzip from [https://tomcat.apache.org](https://tomcat.apache.org), then you should have a file `<tomcat>/bin/catalina.sh`.  Create a new file in the same directory named `<tomcat>/bin/setenv.sh` with the following content:
 
 ```
-CATALINA_OPTS="$CATALINA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+CATALINA_OPTS="$CATALINA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar"
 ```
 
-If the file `<tomcat>/bin/setenv.sh` already exists, then modify that file and add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
+If the file `<tomcat>/bin/setenv.sh` already exists, then modify that file and add `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to `CATALINA_OPTS`.
 
 
 # Tomcat 8 (Windows)
@@ -50,36 +50,36 @@ If the file `<tomcat>/bin/setenv.sh` already exists, then modify that file and a
 You should have a file `<tomcat>/bin/catalina.bat`.  Create a new file in the same directory named `<tomcat>/bin/setenv.bat` with the following content:
 
 ```
-set CATALINA_OPTS=%CATALINA_OPTS% -javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+set CATALINA_OPTS=%CATALINA_OPTS% -javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar
 ```
 
 Quotes are not necessary, but if you want to include them, the proper placement is:
 
 ```
-set "CATALINA_OPTS=%CATALINA_OPTS% javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+set "CATALINA_OPTS=%CATALINA_OPTS% javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar"
 ```
 
-If the file `<tomcat>/bin/setenv.bat` already exists, then modify that file and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
+If the file `<tomcat>/bin/setenv.bat` already exists, then modify that file and add `javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to `CATALINA_OPTS`.
 
 ## Running Tomcat as a Windows service
 
-You should have a file `<tomcat>/bin/tomcat8w.exe`.  Run that executable and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the `Java Options` under the `Java` tab.
+You should have a file `<tomcat>/bin/tomcat8w.exe`.  Run that executable and add `javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to the `Java Options` under the `Java` tab.
 
 
 # JBoss EAP 7
 
 ## Standalone server
 
-Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the existing `JAVA_OPTS` environment variable in the file `JBOSS_HOME/bin/standalone.conf` (Linux) or `JBOSS_HOME/bin/standalone.conf.bat` (Windows), e.g.
+Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to the existing `JAVA_OPTS` environment variable in the file `JBOSS_HOME/bin/standalone.conf` (Linux) or `JBOSS_HOME/bin/standalone.conf.bat` (Windows), e.g.
 
 <pre><code>    ...
-    JAVA_OPTS="<b>-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar</b> -Xms1303m -Xmx1303m ..."
+    JAVA_OPTS="<b>-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar</b> -Xms1303m -Xmx1303m ..."
     ...
 </code></pre>
 
 ## Domain server
 
-Add `--javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the existing `jvm-options` in `JBOSS_HOME/domain/configuration/host.xml`, e.g.
+Add `--javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to the existing `jvm-options` in `JBOSS_HOME/domain/configuration/host.xml`, e.g.
 
 <pre><code>    ...
     &lt;jvms&gt;
@@ -87,7 +87,7 @@ Add `--javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to 
             &lt;heap size="64m" max-size="256m"/&gt;
             &lt;jvm-options&gt;
                 &lt;option value="-server"/&gt;
-                <b>&lt;option value="--javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"/&gt;</b>
+                <b>&lt;option value="--javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar"/&gt;</b>
                 &lt;option value="-XX:MetaspaceSize=96m"/&gt;
                 &lt;option value="-XX:MaxMetaspaceSize=256m"/&gt;
             &lt;/jvm-options&gt;
@@ -124,17 +124,17 @@ Add these lines to `start.ini`
 
 ```
 --exec
---javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+--javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar
 ```
 
 
 # Payara 5
 
-Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the existing `jvm-options` in `glassfish/domains/domain1/config/domain.xml`, e.g.
+Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to the existing `jvm-options` in `glassfish/domains/domain1/config/domain.xml`, e.g.
 
 <pre><code>    ...
     &lt;java-config ...&gt;
-        <b>&lt;jvm-options&gt;javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar&lt;/jvm-options&gt;</b>
+        <b>&lt;jvm-options&gt;javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar&lt;/jvm-options&gt;</b>
         ...
     &lt;/java-config&gt;
     ...
@@ -152,7 +152,7 @@ Java and Process Management > Process definition >  Java Virtual Machine
 ```
 add 
 ```
-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar
 ```
 in "Generic JVM arguments".
 
@@ -163,5 +163,5 @@ Then save and restart the application server.
 
 Create a new file `jvm.options` in the server directory (e.g. <openliberty>/usr/servers/defaultServer), and add this line:
 ```
-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar
 ```
