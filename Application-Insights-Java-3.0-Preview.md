@@ -3,7 +3,7 @@
 * [Overview](#overview)
 * [Quick start](#quick-start)
 * [Auto-collection of requests, dependencies and logs](#auto-collection-of-requests-dependencies-and-logs)
-* [Customizing Application Insights](#customizing-application-insights)
+* [Configuration options](#configuration-options)
 * [Sending custom telemetry from your application](#sending-custom-telemetry-from-your-application)
 * [Upgrading from Application Insights Java SDK 2.x](#upgrading-from-application-insights-java-sdk-2x)
 
@@ -86,7 +86,7 @@ The following are auto-collected by the agent:
 
 [ *new since 2.x ]
 
-# Configuration Options
+# Configuration options
 
 In the `ApplicationInsights.json` file, you can configure
 
@@ -99,7 +99,7 @@ In the `ApplicationInsights.json` file, you can configure
 * Heartbeat interval
 * Self diagnostics
 
-See details at [Application Insights 3.0 Preview Configuration](https://github.com/microsoft/ApplicationInsights-Java/wiki/Customizing-Application-Insights).
+See details at [Application Insights 3.0 Preview Configuration Options](Application-Insights-3.0-Preview-Configuration-Options).
 
 
 # Sending custom telemetry from your application
