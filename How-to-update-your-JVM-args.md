@@ -1,5 +1,5 @@
 
-Tips for adding `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to your JVM args.
+Tips for adding `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to your JVM args:
 
 * [Spring Boot](#spring-boot)
 * [Tomcat 8 (Linux)](#tomcat-8-linux)
