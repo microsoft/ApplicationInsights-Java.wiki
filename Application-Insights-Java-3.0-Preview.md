@@ -86,9 +86,20 @@ The following are auto-collected by the agent:
 
 [ *new since 2.x ]
 
-# Customizing Application Insights 
+# Configuration Options
 
-You can examine the following example of [Application Insights configuration and logs files](https://github.com/microsoft/ApplicationInsights-Java/wiki/Customizing-Application-Insights) to adjust the sampling, diagnostics, heartbeat, and logds.
+In the `ApplicationInsights.json` file, you can configure
+
+* Cloud role name
+* Cloud role instance
+* JMX metrics
+* Sampling
+* Logging capture threshold
+* HTTP Proxy
+* Heartbeat interval
+* Self diagnostics
+
+See details at [Application Insights 3.0 Preview Configuration](https://github.com/microsoft/ApplicationInsights-Java/wiki/Customizing-Application-Insights).
 
 
 # Sending custom telemetry from your application
