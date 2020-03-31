@@ -23,19 +23,24 @@ Download [applicationinsights-agent-3.0.0-PREVIEW.jar](https://github.com/micros
 
 **2. Point the JVM to the agent**
 
-Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application's JVM args
+Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PREVIEW.jar` to your application's JVM args
 
 Tips on [updating your JVM args](https://github.com/microsoft/ApplicationInsights-Java/wiki/How-to-update-your-JVM-args).
 
 **3. Point the agent to your Application Insights resource**
 
-Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
+Create a configuration file named `ApplicationInsights.json`, and place it in the same directory as `applicationinsights-agent-3.0.0-PREVIEW.jar`, with the following content:
 
-`
-export APPLICATIONINSIGHTS_CONNECTION_STRING=InstrumentationKey=00000000-0000-0000-0000-000000000000
-`
+```
+{
+  "instrumentationSettings": {
+    "connectionString": "InstrumentationKey=00000000-0000-0000-0000-000000000000"
+  }
+}
+```
 
-You can find the connection string in your Application Insights resource, e.g.
+You can find your connection string in your Application Insights resource, e.g.
+
 <img src="https://github.com/trask/docs-work-in-progress/raw/master/connectionstring.png" alt="Application Insights Connection String" width="75%"/>
 
 **4. That's it!**
