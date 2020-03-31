@@ -162,6 +162,7 @@ Please note: Java SDK 2.x TelemetryInitializers and TelemetryProcessors will not
 
 
 
+---
 For configuring and troubleshooting Application Insights' Java SDK:
 
 [[ApplicationInsights.xml]]
