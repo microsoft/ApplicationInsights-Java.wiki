@@ -33,6 +33,46 @@ You can find the connection string in your Application Insights resource, e.g.
 
 Now start up your application and go to your Application Insights resource in the Azure portal to see your monitoring data. Note: it may take a few minutes for your monitoring data to show up in the portal.
 
+# Auto-collection of requests, dependencies and logs
+
+The following are auto-collected by the agent:
+
+## Requests
+
+* JMS Consumers* 
+* Kafka Consumers*
+* Netty/WebFlux*
+* Servlets
+* Spring Scheduling*
+
+
+## Dependencies with distributed trace propagation
+
+* Apache HttpClient and HttpAsyncClient
+* gRPC*
+* java.net.HttpURLConnection
+* JMS*
+* Kafka*
+* Netty client*
+* OkHttp
+
+## Other dependencies
+
+* Cassandra*
+* JDBC
+* MongoDB (async* and sync)
+* Redis (Lettuce* and Jedis)
+
+
+## Logs
+
+* java.util.logging*
+* Log4j
+* SLF4J/Logback
+
+[ *new since 2.x ]
+
+
 # Sending custom telemetry from your application
 
 Our goal in 3.0+ is to allow you to send your custom telemetry using standard APIs.
@@ -114,7 +154,11 @@ Or you can also use Application Insights Java SDK 2.x:
   }
 ```
 
+# Upgrading from Application Insights Java SDK 2.x
 
+If you are already using Application Insights Java SDK 2.x in your application, there is no need to remove it, as the 3.0 agent will detect it, and capture and correlate any custom telemetry you are sending via the Java SDK 2.x, while suppressing any auto-collection performed by the Java SDK 2.x in order to prevent duplicate capture.
+
+Please note: Java SDK 2.x TelemetryInitializers and TelemetryProcessors will not be run when using the 3.0 agent. If this functionality is important for you, please reach out to the product team [asw-node-java-pr@microsoft.com](asw-node-java-pr@microsoft.com). We are still designing the replacement for this functionality in the 3.0 agent, and we want to make sure it will cover your use case(s).
 
 
 
