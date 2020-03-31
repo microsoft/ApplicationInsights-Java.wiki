@@ -47,6 +47,23 @@ An example of ApplicationInsights.json configuration file:
   }
 }
 ```
+# Logging threshold configuration
+
+Threshold configuration values and how they correspond to logging levels in different logging frameworks:
+
+| Threshold    | JUL     | Logback | Log4j  |
+|--------------|---------|---------|--------|
+| OFF          | OFF     | OFF     | OFF    |
+| FATAL        | SEVERE  | ERROR   | FATAL  |
+| ERROR/SEVERE | SEVERE  | ERROR   | ERROR  |
+| WARN/WARNING | WARNING | WARN    | WARN   |
+| INFO         | INFO    | INFO    | INFO   |
+| CONFIG       | CONFIG  | DEBUG   | DEBUG  |
+| DEBUG/FINE   | FINE    | DEBUG   | DEBUG  |
+| FINER        | FINER   | DEBUG   | DEBUG  |
+| TRACE/FINEST | FINEST  | TRACE   | TRACE  |
+| ALL          | ALL     | ALL     | ALL    |
+
 
 # Sending the agent logs to a file:
 
