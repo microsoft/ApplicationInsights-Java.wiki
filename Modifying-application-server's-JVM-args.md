@@ -1,14 +1,69 @@
 
 Tips for adding `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application server's JVM args
 
+* [Spring Boot](#spring-boot)
+* [Tomcat 8 (Linux)](#tomcat-8-linux)
+* [Tomcat 8 (Windows)](#tomcat-8-windows)
 * [JBoss EAP 7](#jboss-eap-7)
 * [Jetty 9](#jetty-9)
 * [Payara 5](#payara-5)
-* [Tomcat 8 (Linux)](#tomcat-8-linux)
-* [Tomcat 8 (Windows)](#tomcat-8-windows)
 * [WebSphere 8](#websphere-8)
 * [OpenLiberty 18](#openliberty-18)
-* [Spring Boot](#spring-boot)
+
+
+# Spring Boot
+
+Add the JVM arg `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` somewhere before `-jar <myapp.jar>`, e.g.
+
+```
+java javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar -jar myapp.jar
+```
+
+(args placed after `-jar <myapp.jar>` are passed to the app as program args).
+
+
+# Tomcat 8 (Linux)
+
+## Tomcat installed via `apt-get` or `yum`
+
+If you installed Tomcat via `apt-get` or `yum`, then you should have a file `/etc/tomcat8/tomcat8.conf`.  Add this line to the end of that file:
+
+```
+JAVA_OPTS="$JAVA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+```
+
+## Tomcat installed via download and unzip
+
+If you installed Tomcat via download and unzip from [https://tomcat.apache.org](https://tomcat.apache.org), then you should have a file `<tomcat>/bin/catalina.sh`.  Create a new file in the same directory named `<tomcat>/bin/setenv.sh` with the following content:
+
+```
+CATALINA_OPTS="$CATALINA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+```
+
+If the file `<tomcat>/bin/setenv.sh` already exists, then modify that file and add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
+
+
+# Tomcat 8 (Windows)
+
+## Running Tomcat from the command line
+
+You should have a file `<tomcat>/bin/catalina.bat`.  Create a new file in the same directory named `<tomcat>/bin/setenv.bat` with the following content:
+
+```
+set CATALINA_OPTS=%CATALINA_OPTS% -javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+```
+
+Quotes are not necessary, but if you want to include them, the proper placement is:
+
+```
+set "CATALINA_OPTS=%CATALINA_OPTS% javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
+```
+
+If the file `<tomcat>/bin/setenv.bat` already exists, then modify that file and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
+
+## Running Tomcat as a Windows service
+
+You should have a file `<tomcat>/bin/tomcat8w.exe`.  Run that executable and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the `Java Options` under the `Java` tab.
 
 
 # JBoss EAP 7
@@ -86,50 +141,6 @@ Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to t
 </code></pre>
 
 
-# Tomcat 8 (Linux)
-
-## Tomcat installed via `apt-get` or `yum`
-
-If you installed Tomcat via `apt-get` or `yum`, then you should have a file `/etc/tomcat8/tomcat8.conf`.  Add this line to the end of that file:
-
-```
-JAVA_OPTS="$JAVA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
-```
-
-## Tomcat installed via download and unzip
-
-If you installed Tomcat via download and unzip from [https://tomcat.apache.org](https://tomcat.apache.org), then you should have a file `<tomcat>/bin/catalina.sh`.  Create a new file in the same directory named `<tomcat>/bin/setenv.sh` with the following content:
-
-```
-CATALINA_OPTS="$CATALINA_OPTS javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
-```
-
-If the file `<tomcat>/bin/setenv.sh` already exists, then modify that file and add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
-
-
-# Tomcat 8 (Windows)
-
-## Running Tomcat from the command line
-
-You should have a file `<tomcat>/bin/catalina.bat`.  Create a new file in the same directory named `<tomcat>/bin/setenv.bat` with the following content:
-
-```
-set CATALINA_OPTS=%CATALINA_OPTS% -javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
-```
-
-Quotes are not necessary, but if you want to include them, the proper placement is:
-
-```
-set "CATALINA_OPTS=%CATALINA_OPTS% javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar"
-```
-
-If the file `<tomcat>/bin/setenv.bat` already exists, then modify that file and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to `CATALINA_OPTS`.
-
-## Running Tomcat as a Windows service
-
-You should have a file `<tomcat>/bin/tomcat8w.exe`.  Run that executable and add `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to the `Java Options` under the `Java` tab.
-
-
 # WebSphere 8
 
 Open Management Console
@@ -154,14 +165,3 @@ Create a new file `jvm.options` in the server directory (e.g. <openliberty>/usr/
 ```
 javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
 ```
-
-
-# Spring Boot
-
-Add the JVM arg `javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` somewhere before `-jar <myapp.jar>`, e.g.
-
-```
-java javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar -jar myapp.jar
-```
-
-(args placed after `-jar <myapp.jar>` are passed to the app as program args).
