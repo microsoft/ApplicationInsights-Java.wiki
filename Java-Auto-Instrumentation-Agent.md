@@ -3,6 +3,7 @@
 * [Overview](#overview)
 * [Quick start](#quick-start)
 * [Auto-collection of requests, dependencies and logs](#auto-collection-of-requests-dependencies-and-logs)
+* [Customizing Application Insights](#customizing-application-insights)
 * [Sending custom telemetry from your application](#sending-custom-telemetry-from-your-application)
 * [Upgrading from Application Insights Java SDK 2.x](#upgrading-from-application-insights-java-sdk-2x)
 
@@ -79,6 +80,10 @@ The following are auto-collected by the agent:
 * SLF4J/Logback
 
 [ *new since 2.x ]
+
+# Customizing Application Insights 
+
+You can examine the following example of [Application Insights configuration and logs files](https://github.com/microsoft/ApplicationInsights-Java/wiki/Customizing-Application-Insights) to adjust the sampling, diagnostics, heartbeat, and logds.
 
 
 # Sending custom telemetry from your application
