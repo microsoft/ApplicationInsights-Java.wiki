@@ -45,7 +45,7 @@ You can find your connection string in your Application Insights resource, e.g.
 
 **4. That's it!**
 
-Now start up your application and go to your Application Insights resource in the Azure portal to see your monitoring data. Note: it may take a few minutes for your monitoring data to show up in the portal.
+Now start up your application and go to your Application Insights resource in the Azure portal to see your monitoring data. Note: it may take a couple of minutes for your monitoring data to show up in the portal.
 
 # Auto-collection of requests, dependencies and logs
 
