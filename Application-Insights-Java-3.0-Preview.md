@@ -13,7 +13,7 @@ One of the major goals of 3.0 is to simplify the onboarding experience.
 
 Adding the Application Insights Java SDK to your application is no longer required, as the 3.0 agent [auto-collects requests, dependencies, and logs](#auto-collection-of-requests-dependencies-and-logs) all on its own.
 
-But don't worry, you can still [send custom telemetry from your application](#sending-custom-telemetry-from-your-application) if you wish, and the 3.0 agent will track and correlate it along with all of the auto-collected telemetry.
+But don't worry, it will still pick up [custom telemetry that you send from your application](#sending-custom-telemetry-from-your-application), and the 3.0 agent will track and correlate it along with all of the auto-collected telemetry.
 
 # Quick start
 
