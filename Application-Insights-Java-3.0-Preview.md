@@ -2,8 +2,8 @@
 
 * [Overview](#overview)
 * [Quick start](#quick-start)
-* [Auto-collection of requests, dependencies and logs](#auto-collection-of-requests-dependencies-and-logs)
 * [Configuration options](#configuration-options)
+* [Auto-collected requests, dependencies and logs](#auto-collected-requests-dependencies-and-logs)
 * [Sending custom telemetry from your application](#sending-custom-telemetry-from-your-application)
 * [Upgrading from Application Insights Java SDK 2.x](#upgrading-from-application-insights-java-sdk-2x)
 
@@ -41,54 +41,16 @@ Create a configuration file named `ApplicationInsights.json`, and place it in th
 
 You can find your connection string in your Application Insights resource, e.g.
 
-<img src="https://github.com/trask/docs-work-in-progress/raw/master/connectionstring.png" alt="Application Insights Connection String" width="75%"/>
+<img src="https://github.com/trask/docs-work-in-progress/raw/master/connectionstring.png" alt="Application Insights Connection String" width="75%"/><br>
+
 
 **4. That's it!**
 
 Now start up your application and go to your Application Insights resource in the Azure portal to see your monitoring data. Note: it may take a couple of minutes for your monitoring data to show up in the portal.
 
-# Auto-collection of requests, dependencies and logs
-
-The following are auto-collected by the agent:
-
-## Requests
-
-* JMS Consumers* 
-* Kafka Consumers*
-* Netty/WebFlux*
-* Servlets
-* Spring Scheduling*
-
-
-## Dependencies with distributed trace propagation
-
-* Apache HttpClient and HttpAsyncClient
-* gRPC*
-* java.net.HttpURLConnection
-* JMS*
-* Kafka*
-* Netty client*
-* OkHttp
-
-## Other dependencies
-
-* Cassandra*
-* JDBC
-* MongoDB (async* and sync)
-* Redis (Lettuce* and Jedis)
-
-
-## Logs
-
-* java.util.logging*
-* Log4j
-* SLF4J/Logback
-
-[ *new since 2.x ]
-
 # Configuration options
 
-In the `ApplicationInsights.json` file, you can configure
+In the `ApplicationInsights.json` file, you can additionally configure:
 
 * Cloud role name
 * Cloud role instance
@@ -99,8 +61,40 @@ In the `ApplicationInsights.json` file, you can configure
 * Heartbeat interval
 * Self diagnostics
 
-See details at [Application Insights 3.0 Preview Configuration Options](Application-Insights-3.0-Preview-Configuration-Options).
+See details at [Application Insights 3.0 Preview Configuration Options](https://github.com/microsoft/ApplicationInsights-Java/wiki/Application-Insights-3.0-Preview-Configuration-Options).
 
+# Auto-collected requests, dependencies and logs
+
+### Requests
+
+* JMS Consumers
+* Kafka Consumers
+* Netty/WebFlux
+* Servlets
+* Spring Scheduling
+
+### Dependencies with distributed trace propagation
+
+* Apache HttpClient and HttpAsyncClient
+* gRPC
+* java.net.HttpURLConnection
+* JMS
+* Kafka
+* Netty client
+* OkHttp
+
+### Other dependencies
+
+* Cassandra
+* JDBC
+* MongoDB (async and sync)
+* Redis (Lettuce and Jedis)
+
+### Logs
+
+* java.util.logging
+* Log4j
+* SLF4J/Logback
 
 # Sending custom telemetry from your application
 
