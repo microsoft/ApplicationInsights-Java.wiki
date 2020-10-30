@@ -1,3 +1,6 @@
+**Default metrics captured as custom metrics:**
+
+
 "Current Thread Count"
 
     java.lang:type=Threading / ThreadCount
@@ -14,13 +17,18 @@
 
     Sum of time across all GC MXBeans (diff since last reported)
 
-“Available Bytes”
-
-    java.lang:type=OperatingSystem / FreePhysicalMemorySize
-
 “Heap Memory Used (MB)”
 
     java.lang:type=Memory / HeapMemoryUsage.Used
+
+
+
+**Default metrics captured as performance counters:**
+
+
+“Available Bytes”
+
+    java.lang:type=OperatingSystem / FreePhysicalMemorySize
 
 “Private Bytes”
 
