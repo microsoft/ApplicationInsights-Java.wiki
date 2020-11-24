@@ -22,6 +22,18 @@ To enable this preview feature, add the following to your `applicationinsights.j
 }
 ```
 
+## Adding OpenTelemetry API to your application
+
+```
+<dependencies>
+  <dependency>
+    <groupId>io.opentelemetry</groupId>
+    <artifactId>opentelemetry-api</artifactId>
+    <version>0.11.0</version>
+  </dependency>
+</dependencies>
+```
+
 ## Adding custom dimensions to your request telemetry
 
 ```
