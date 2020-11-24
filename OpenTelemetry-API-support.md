@@ -1,3 +1,5 @@
+3.0.1 is not released yet
+
 :warning: This feature is in preview, as the OpenTelemetry API itself is still in beta.
 
 ## Version compatibility while in preview
