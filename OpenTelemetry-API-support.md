@@ -1,4 +1,4 @@
-3.0.1 is not released yet
+:no_entry: 3.0.1 is not released yet, this is only draft documentation
 
 :warning: This feature is in preview, as the OpenTelemetry API itself is still in beta.
 
