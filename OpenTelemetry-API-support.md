@@ -8,7 +8,7 @@
 
 | Application Insights Java Agent | OpenTelemetry API Beta |
 |---------------------------------|------------------------|
-| 3.0.1                           | 0.11.0                 |
+| 3.0.1                           | 0.12.0                 |
 
 When this feature is out of preview, older versions of OpenTelemetry API will continue to be supported by newer versions of the Application Insights Java Agent.
 
@@ -31,7 +31,7 @@ To enable this preview feature, add the following to your `applicationinsights.j
   <dependency>
     <groupId>io.opentelemetry</groupId>
     <artifactId>opentelemetry-api</artifactId>
-    <version>0.11.0</version>
+    <version>0.12.0</version>
   </dependency>
 </dependencies>
 ```
