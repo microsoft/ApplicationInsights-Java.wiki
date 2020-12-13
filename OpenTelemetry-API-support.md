@@ -8,7 +8,7 @@
 
 | Application Insights Java Agent | OpenTelemetry API Beta |
 |---------------------------------|------------------------|
-| 3.0.1                           | 0.12.0                 |
+| 3.0.1-BETA                      | 0.12.0                 |
 
 When this feature is out of preview, older versions of OpenTelemetry API will continue to be supported by newer versions of the Application Insights Java Agent.
 
