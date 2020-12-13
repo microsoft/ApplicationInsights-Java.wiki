@@ -39,7 +39,7 @@ To enable this preview feature, add the following to your `applicationinsights.j
 ## Adding custom dimensions to your request telemetry
 
 ```
-Span.current().setAttribute("mydim", "value");
+Span.current().setAttribute("mydimension", "myvalue");
 ```
 
 Note: if your code is inside of a Spring controller, `Span.current()` will reference the `InProc` dependency that represents the controller call. In this case, you will need to add your code to a web filter that runs before the Spring controller, at which time `Span.current()` will refer to the request.
