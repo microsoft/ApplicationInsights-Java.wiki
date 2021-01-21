@@ -1,4 +1,4 @@
-**Default metrics captured as custom metrics:**
+### Default metrics captured as custom metrics:
 
 
 "Current Thread Count"
@@ -23,7 +23,7 @@
 
 
 
-**Default metrics captured as performance counters:**
+### Default metrics captured as performance counters:
 
 
 “Available Bytes”
