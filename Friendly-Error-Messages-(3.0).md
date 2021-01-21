@@ -1,4 +1,3 @@
-## List of Friendly Error messages thrown by Java agent:
 
 ### Most common issues
 
