@@ -14,7 +14,7 @@ To enable this preview feature, add the following to your `applicationinsights.j
 }
 ```
 
-You can also enable this preview feature using the environment variable `APPLICATIONINSIGHTS_PREVIEW_OTEL_API_SUPPORT=true` (which will then take precedence over cloud role name specified in the json configuration).
+You can also enable this preview feature by setting the environment variable `APPLICATIONINSIGHTS_PREVIEW_OTEL_API_SUPPORT` to `true` (which will then take precedence over cloud role name specified in the json configuration).
 
 ## Adding OpenTelemetry API to your application
 
