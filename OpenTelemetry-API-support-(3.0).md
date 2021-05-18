@@ -9,7 +9,7 @@ To enable this preview feature, add the following to your `applicationinsights.j
 ```
 {
   "preview": {
-    "opentelemetryApiSupport": true
+    "openTelemetryApiSupport": true
   }
 }
 ```
