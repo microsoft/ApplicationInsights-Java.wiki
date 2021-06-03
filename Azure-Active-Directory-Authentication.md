@@ -21,6 +21,7 @@ Following are the high level view of the steps involved in enabling AAD authenti
     -   If using service principal, follow these [steps](https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal) to create an Azure AD application and service principal that can access resources. We recommend to use this type of authentication only during development.
 2. Follow these [steps](https://docs.microsoft.com/azure/role-based-access-control/role-assignments-portal?tabs=current) to add `"Monitoring Metrics Publisher"` role from the Application Insights resource to the Azure resource from which the telemetry is sent.
 3. Add the authentication related [configuration](#supported-types-of-authentication) to the ApplicationInsights.json configuration file.
+4. Follow these [steps](#steps-to-create-application-insights-resource-using-a-template) to create a Application Insights resource with `"DisableLocalAuth=true"` setting.
 
 ## Supported types of authentication
 
@@ -68,3 +69,5 @@ Here is an example on how to configure Java agent to use service principal for a
     }
 }
 ```
+
+## Steps to create Application Insights resource using a template
