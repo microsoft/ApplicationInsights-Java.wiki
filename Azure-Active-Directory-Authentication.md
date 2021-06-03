@@ -150,4 +150,9 @@ Here is an example on how to configure Java agent to use service principal for a
     }
 }
 ``` 
-4. 
+4. Follow these [steps](#steps-to-get-workspaceresourceid) to get the correct workspace resource id.
+5. Click on purchase/deploy to create the application insights resource
+
+## Steps to get workspaceResourceId
+
+
