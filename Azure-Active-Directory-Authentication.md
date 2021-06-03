@@ -76,7 +76,7 @@ Here is an example on how to configure Java agent to use service principal for a
 > The following steps might change when this feature is enabled in UI
 
 1. Search for `"Templates"` in Azure Portal and create a new template.
-2. Copy the following template 
+2. Copy the following template and paste it in the template creation page.
 ```json
 {
     "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
@@ -114,9 +114,40 @@ Here is an example on how to configure Java agent to use service principal for a
                 "Application_Type": "[parameters('type')]",
                 "Flow_Type": "Redfield",
                 "Request_Source": "[parameters('requestSource')]",
-                "WorkspaceResourceId": "[parameters('workspaceResourceId')]"
+                "WorkspaceResourceId": "[parameters('workspaceResourceId')]",
+                "DisableLocalAuth": true
             }
         }
     ]
 }
 ```
+3. Once the template is created, click on `deploy`. This will take you to a menu where the user can edit both the template and parameters.
+4. Click on `Edit parameters` and paste the following json
+
+```json
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "type": {
+            "value": "web"
+        },
+        "name": {
+            "value": "Your Application Insights Resource name"
+        },
+        "regionId": {
+            "value": "Your desired region(for example:westus2)"
+        },
+        "tagsArray": {
+            "value": {}
+        },
+        "requestSource": {
+            "value": "CustomDeployment"
+        },
+        "workspaceResourceId": {
+            "value": "Your workspace resource Id"
+        }
+    }
+}
+``` 
+4. 
