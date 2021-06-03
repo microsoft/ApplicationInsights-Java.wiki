@@ -71,3 +71,8 @@ Here is an example on how to configure Java agent to use service principal for a
 ```
 
 ## Steps to create Application Insights resource using a template
+> [!NOTE]
+> As of today Application Insights UI donot support adding the `"DisableLocalAuth=true"` to the resource.
+> The following steps might change when this feature is enabled in UI
+
+
