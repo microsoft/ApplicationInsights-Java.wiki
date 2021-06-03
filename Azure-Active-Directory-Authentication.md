@@ -76,7 +76,7 @@ Here is an example on how to configure Java agent to use service principal for a
 > The following steps might change when this feature is enabled in UI
 
 1. Search for `"Templates"` in Azure Portal and create a new template.
-2. Copy the following template and paste it in the template creation page.
+2. Paste the following template in the template creation page.
 ```json
 {
     "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
