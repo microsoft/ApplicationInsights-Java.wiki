@@ -156,7 +156,7 @@ Here is an example on how to configure Java agent to use service principal for a
 ## Steps to get workspaceResourceId
 
 1. Follow these [steps](https://docs.microsoft.com/en-us/azure/azure-monitor/app/create-workspace-resource#create-workspace-based-resource) to create a workspace based Application Insights resource. During the last step of creation do not click on `Create`. 
-2. Click 'Download a template for automation', which will take you to a sample template.
-3. Click on 'Parameters' tab, copy the "workspaceResourceId" from this resource and use it in the template creation.
+2. Click `'Download a template for automation'`, which will take you to a sample template.
+3. Click on `'Parameters'` tab, copy the "workspaceResourceId" from this resource and use it in the template creation.
 
 
