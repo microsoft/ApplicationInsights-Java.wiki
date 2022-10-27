@@ -35,10 +35,12 @@ self-diagnostics features configured at the TRACE level:
 
 Please download [app.jar](https://aijava.blob.core.windows.net/tools/app.jar) and the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
 
-Please execute the following command line with [your connection string configured](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config), [Application Insights enabled with a JVM argument](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-spring-boot#enabling-with-jvm-argument) and the [self-diagnostics at the TRACE level](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config#self-diagnostics):
+Please execute the following command line:
 
 ```bash
-java -jar app.jar 
+export APPLICATIONINSIGHTS_CONNECTION_STRING=...
+export APPLICATIONINSIGHTS_SELF_DIAGNOSTICS_LEVEL=trace
+java -javaagent:applicationinsights-agent-{version}.jar -jar app.jar 
 ```
 
 
