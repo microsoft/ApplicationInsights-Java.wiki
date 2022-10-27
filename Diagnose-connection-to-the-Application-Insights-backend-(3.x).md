@@ -1,6 +1,14 @@
+# Connection string check
+
 First, please check the value of the [connection string](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config#connection-string).
 
-Then, if you still have a connection problem, please download [agent-test.jar](https://aijava.blob.core.windows.net/tools/agent-test.jar).
+# Application Insights test
+
+If you still have a connection problem, please follow the instruction below.
+
+## You use a JDK 
+
+Please download [agent-test.jar](https://aijava.blob.core.windows.net/tools/agent-test.jar).
 
 If you use APPLICATIONINSIGHTS_CONNECTION_STRING environment variable to set the connection string, execute the following command line:
 
@@ -22,6 +30,19 @@ self-diagnostics features configured at the TRACE level:
   }
 }
 ```
+
+## You use a JRE
+
+Please download [app.jar](https://aijava.blob.core.windows.net/tools/app.jar) and the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
+
+Please execute the following command line with [your connection string configured](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config), [Application Insights enabled with a JVM argument](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-spring-boot#enabling-with-jvm-argument) and the [self-diagnostics at the TRACE level](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config#self-diagnostics):
+
+```bash
+java -jar app.jar 
+```
+
+
+## Results
 
 After the execution of the command line, the application will exit.
 
