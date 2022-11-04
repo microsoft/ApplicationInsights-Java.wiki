@@ -25,7 +25,7 @@ Note:
 This message is only logged the first time it occurs after startup.
 ```
 
-For Application Insights <= 3.4.2:
+For Application Insights >= 3.3.0 and <= 3.4.2:
 
 ```
 ERROR c.a.m.o.e.i.p.TelemetryPipeline - *************************Application Insights Java Agent failed to connect to https:/....in.applicationinsights.azure.com/v2.1/track*************************Description:Unable to find valid certification path to requested target.Action:Please import the SSL certificate from https://.../v2.1/track, into the default java key store located at:... more about importing the certificate here: https://go.microsoft.com/fwlink/?linkid=2151450Note:This message is only logged the first time it occurs after startup.
