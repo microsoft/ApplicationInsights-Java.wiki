@@ -38,33 +38,6 @@ If you have one of these errors, please follow the instructions in the error mes
 
 If you still have a connection problem, please follow the instruction below.
 
-## You use a JDK 
-
-Please download [agent-test.jar](https://aijava.blob.core.windows.net/tools/agent-test.jar).
-
-If you use APPLICATIONINSIGHTS_CONNECTION_STRING environment variable to set the connection string, execute the following command line:
-
-```bash
-java -jar agent-test.jar
-```
-
-
-If you define the connection string in a configuration file, please read [this page](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-standalone-config#configuration-file-path) to adapt the command line above and be sure to have the
-
-self-diagnostics features configured at the TRACE level:
-
-```json
-{
-  "connectionString": "...",
-  "selfDiagnostics": {
-    "destination": "file+console",
-    "level": "TRACE"
-  }
-}
-```
-
-## You use a JRE
-
 Please download [app.jar](https://aijava.blob.core.windows.net/tools/app.jar) and the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
 
 Please execute the following command line:
