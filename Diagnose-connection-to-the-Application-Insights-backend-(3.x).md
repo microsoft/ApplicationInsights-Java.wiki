@@ -34,9 +34,22 @@ ERROR c.a.m.o.e.i.p.TelemetryPipeline - *************************Application Ins
 
 If you have one of these errors, please follow the instructions in the error message.
 
-# Application Insights test
+# Additional tests
 
-If you still have a connection problem, please follow the instruction below.
+If you still have a connection problem, please follow the instructions below.
+
+## Ping test
+
+Please download [ping-tool-2.jar](https://aijava.blob.core.windows.net/tools/ping-tool-2.jar).
+
+Please execute the following command and send the result to Microsoft support:
+
+```bash
+java -jar ping-tool2.jar "<connection-string>"
+```
+
+
+## Application Insights test
 
 Please download [app.jar](https://aijava.blob.core.windows.net/tools/app.jar) and the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
 
@@ -47,9 +60,6 @@ export APPLICATIONINSIGHTS_CONNECTION_STRING=...
 export APPLICATIONINSIGHTS_SELF_DIAGNOSTICS_LEVEL=trace
 java -javaagent:applicationinsights-agent-{version}.jar -jar app.jar 
 ```
-
-
-## Results
 
 After the execution of the command line, the application will exit.
 
