@@ -1,6 +1,13 @@
-#
 
-This feature is _experimental_ and available from Application Insights 3.4.6.
+
+This feature is _experimental_. 
+
+Prerequisites:
+* Application Insights version >= 3.4.6 
+* Java >=9
+* Non OpenJ9 JVM
+
+The feature disables the JVM C2 compiler during the Application Insights initialization and re-enables it after.
 
 ## How to configure this feature?
 First, create a `jvm-disable-c2.json` file with the following content:
