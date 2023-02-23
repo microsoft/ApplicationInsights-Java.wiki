@@ -45,7 +45,7 @@ Please download [ping-tool-3.jar](https://aijava.blob.core.windows.net/tools/pin
 Please execute the following command and send the result to Microsoft support:
 
 ```bash
-java -jar ping-tool-3.jar "<connection-string>"
+java -jar ping-tool-4.jar "<connection-string>"
 ```
 
 
