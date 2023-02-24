@@ -1,6 +1,6 @@
 
 
-This feature is _experimental_. 
+_This feature is experimental today. If it allows you to reduce your startup time with Application Insights or run your application using fewer CPU cores, don't hesitate to [create an issue with your results](https://github.com/microsoft/ApplicationInsights-Java/issues/new?assignees=&labels=&template=feature_request.md). We may then consider official support for this feature._
 
 Prerequisites:
 * Application Insights version >= 3.4.6 
