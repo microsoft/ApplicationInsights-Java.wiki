@@ -35,7 +35,7 @@ Display the attributes of this bean: `info`
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/2f05f019-d219-4515-8a9d-822db7a882c1)
 
-You can evaluate an attribute: `get <attribute-name>`
+You can then evaluate an attribute: `get <attribute-name>`
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/8d531751-3b20-42d5-af4d-5c241017316e)
 
