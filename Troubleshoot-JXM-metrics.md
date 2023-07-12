@@ -39,6 +39,8 @@ You can evaluate an attribute: `get <attribute-name>`
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/8d531751-3b20-42d5-af4d-5c241017316e)
 
+_JMXTerm has added a `:` at the end of the objectName._
+
 The  [JMX metrics configuration](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-jmx-metrics-configuration) has to contain available objectName and attribute name.
 
 ```json
