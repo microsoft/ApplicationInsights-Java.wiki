@@ -1,8 +1,8 @@
 This page aims to help to troubleshoot [JMX metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-jmx-metrics-configuration).
 
-First, [download JMX term](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fjiaqi%2Fjmxterm%2Freleases%2Fdownload%2Fv1.0.2%2Fjmxterm-1.0.2-uber.jar&sa=D&sntz=1&usg=AOvVaw2m3E2DyM0RX3I09iemadRV).
+First, [download JMXTerm](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fjiaqi%2Fjmxterm%2Freleases%2Fdownload%2Fv1.0.2%2Fjmxterm-1.0.2-uber.jar&sa=D&sntz=1&usg=AOvVaw2m3E2DyM0RX3I09iemadRV).
 
-After, start JMX term: `java -jar jmxterm-1.0.2-uber.jar`
+After, start JMXTerm: `java -jar jmxterm-1.0.2-uber.jar`
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/14f2ab9f-86b6-4e78-8ee6-a24bf7ad6f96)
 
