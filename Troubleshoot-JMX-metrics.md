@@ -10,6 +10,8 @@ Type `jvms` to have the PIDs of the Java applications.
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/cf74280a-c4dc-4d18-8bd9-5dae168319d1)
 
+The `jvms` command may not work ([see](https://docs.cyclopsgroup.org/jmxterm/faq)). In this case, you can use the `jcmd` or `jps` Java command to retrieve the PID of your application before using JMXTerm.
+
 Open a connection to your application: `open <PID>`.
 
 ![image](https://github.com/microsoft/ApplicationInsights-Java/assets/14811066/47eb6b2a-c8e0-4f0f-8cc8-6f462c26ec1b)
