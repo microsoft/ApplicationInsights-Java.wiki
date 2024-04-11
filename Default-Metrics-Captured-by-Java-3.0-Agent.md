@@ -22,6 +22,7 @@
     java.lang:type=Memory / HeapMemoryUsage.Used
 
 "Suspected Deadlocked Threads"
+
     java.lang:type=Threading 
 
     value: 
