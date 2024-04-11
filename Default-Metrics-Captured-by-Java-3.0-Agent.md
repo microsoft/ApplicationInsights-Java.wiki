@@ -21,7 +21,12 @@
 
     java.lang:type=Memory / HeapMemoryUsage.Used
 
+"Suspected Deadlocked Threads"
+    java.lang:type=Threading 
 
+    value: 
+    long[] threadIds = threadBean.findDeadlockedThreads();
+    int blockedThreadCount = threadIds == null ? 0 : threadIds.length;
 
 ### Default metrics captured as performance counters:
 
