@@ -21,6 +21,12 @@
 
     java.lang:type=Memory / HeapMemoryUsage.Used
 
+“% Of Max Heap Memory Used”
+
+    java.lang:type=Memory / HeapMemoryUsage.Used
+    divided by
+    java.lang:type=Memory / HeapMemoryUsage.Max
+
 "Suspected Deadlocked Threads"
 
     java.lang:type=Threading 
