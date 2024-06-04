@@ -38,11 +38,11 @@
 ### Default metrics captured as performance counters:
 
 
-“Available Bytes”
+["Available Bytes"](https://learn.microsoft.com/en-us/azure/azure-monitor/app/standard-metrics#available-memory-performancecountersavailablememory)
 
     java.lang:type=OperatingSystem / FreePhysicalMemorySize
 
-“Private Bytes”
+["Private Bytes"](https://learn.microsoft.com/en-us/azure/azure-monitor/app/standard-metrics#process-private-bytes-performancecountersprocessprivatebytes)
 
     java.lang:type=Memory / HeapMemoryUsage.Used + NonHeapMemoryUsage.Used
 
@@ -50,10 +50,10 @@
 
     java.lang:type=OperatingSystem / ProcessCpuTime (diff since last reported, normalized by time and number of CPUs)
 
-“% Processor Time”, instance: “_Total”
+["% Processor Time", instance: "_Total"](https://learn.microsoft.com/en-us/azure/azure-monitor/app/standard-metrics#processor-time-performancecountersprocessorcpupercentage)
 
     /proc/stat (I don’t understand this calculation???)
 
-“IO Data Bytes/sec”
+["IO Data Bytes/sec"](https://learn.microsoft.com/en-us/azure/azure-monitor/app/standard-metrics#processor-time-performancecountersprocessorcpupercentage)
 
     /proc/<pid>/io
