@@ -40,12 +40,12 @@ If you still have a connection problem, please follow the instructions below.
 
 ## Ping test
 
-Please download [ping-tool-4.jar](https://aijava.blob.core.windows.net/tools/ping-tool-4.jar).
+Please download and unzip [ping-tool.jar.zip](https://github.com/user-attachments/files/17636154/ping-tool.jar.zip).
 
 Please execute the following command and send the result to Microsoft support:
 
 ```bash
-java -jar ping-tool-4.jar "<connection-string>"
+java -jar ping-tool.jar "<connection-string>"
 ```
 
 
