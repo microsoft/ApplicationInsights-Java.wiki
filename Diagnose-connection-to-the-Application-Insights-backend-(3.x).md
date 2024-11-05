@@ -51,7 +51,10 @@ java -jar ping-tool.jar "<connection-string>"
 
 ## Application Insights test
 
-Please download [app.jar](https://aijava.blob.core.windows.net/tools/app.jar) and the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
+
+
+
+Please download and unzip [app.jar.zip](https://github.com/user-attachments/files/17636182/app.jar.zip) and download the [last version of Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#enable-azure-monitor-application-insights).
 
 Please execute the following command line:
 
